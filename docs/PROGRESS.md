@@ -14,7 +14,7 @@
 - Backfill + wallet scoring CLI scripts
 - 3 seed tokens added: $unc, $Bull, $BURNIE
 - Dependencies installed, .env configured with Helius + Birdeye keys
-- Repo pushed to GitHub: https://github.com/winstontai/memecoindetection
+- Repo pushed to GitHub: https://github.com/winstontys/memecoindetection
 
 ### Blocked: Historical Backfill
 **Problem:** Helius enhanced transaction API returns ALL transaction types (not just trades). High-volume tokens like $Bull have 50K+ transactions per day, making it impossible to paginate back to pre-announcement dates.
